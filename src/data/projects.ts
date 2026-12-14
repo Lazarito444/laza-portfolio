@@ -28,30 +28,45 @@ export const GH = "https://github.com/Lazarito444";
 
 export const projects: Project[] = [
   {
-    id: "project-seasonpal",
+    id: "project-questify",
     featured: true,
+    lanes: "mobile backend",
+    pillKey: "p3.pill",
+    live: true,
+    titleKey: "p3.title",
+    descKey: "p3.desc",
+    linkKey: "p3.link",
+    link: `${GH}/Questify`,
+    tags: ["Flutter", "Drift", "Riverpod"],
+    sideFile: "FILE_01 / questify",
+    shot: [
+      "clean architecture + DDD",
+      "offline-first · sqlite ledger",
+    ],
+    screens: [
+      { src: "assets/questify-today.jpg", alt: "Questify Today screen with habits, streaks and coin balance", width: 487, height: 1054 },
+      { src: "assets/questify-rewards.jpg", alt: "Questify Rewards screen with redeemable treats", width: 487, height: 1054 },
+    ],
+    noteKey: "p3.note",
+  },
+  {
+    id: "project-seasonpal",
+    num: "02",
     lanes: "mobile frontend",
     pillKey: "p1.pill",
-    live: true,
     titleKey: "p1.title",
     descKey: "p1.desc",
     linkKey: "p1.link",
     link: `${GH}/SeasonPal`,
     tags: ["Flutter", "Dart", "AI"],
-    sideFile: "FILE_01 / seasonpal",
     shot: [
       "flutter · dart",
       "recipes · collections · community",
     ],
-    screens: [
-      { src: "assets/seasonpal-home.jpg", alt: "SeasonPal home screen with today's seasonal recipes", width: 487, height: 1988 },
-      { src: "assets/seasonpal-search.jpg", alt: "SeasonPal search screen with pantry-matched recipe results", width: 487, height: 2250 },
-    ],
-    noteKey: "p1.note",
   },
   {
     id: "project-aroel",
-    num: "02",
+    num: "03",
     lanes: "frontend backend",
     pillKey: "p2.pill",
     titleKey: "p2.title",
@@ -62,21 +77,6 @@ export const projects: Project[] = [
     shot: [
       "docs/scope-and-design.md",
       "warm-paper design system",
-    ],
-  },
-  {
-    id: "project-questify",
-    num: "03",
-    lanes: "mobile backend",
-    pillKey: "p3.pill",
-    titleKey: "p3.title",
-    descKey: "p3.desc",
-    linkKey: "p3.link",
-    link: `${GH}/Questify`,
-    tags: ["Flutter", "Drift", "Riverpod"],
-    shot: [
-      "clean architecture + DDD",
-      "offline-first · sqlite ledger",
     ],
   },
   {

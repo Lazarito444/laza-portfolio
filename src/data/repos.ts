@@ -13,6 +13,16 @@ export interface Repo {
 
 export const repos: Repo[] = [
   {
+    id: "repo-questify",
+    name: "Questify",
+    url: "https://github.com/Lazarito444/Questify",
+    pillKey: "r3.pill",
+    descKey: "r3.desc",
+    color: "#00b4ab",
+    lang: "Dart",
+    noteKey: "r3.note",
+  },
+  {
     id: "repo-seasonpal",
     name: "SeasonPal",
     url: "https://github.com/Lazarito444/SeasonPal",
@@ -31,16 +41,6 @@ export const repos: Repo[] = [
     color: "#178600",
     lang: "C#",
     noteKey: "r2.note",
-  },
-  {
-    id: "repo-questify",
-    name: "Questify",
-    url: "https://github.com/Lazarito444/Questify",
-    pillKey: "r3.pill",
-    descKey: "r3.desc",
-    color: "#00b4ab",
-    lang: "Dart",
-    noteKey: "r3.note",
   },
   {
     id: "repo-expenselab",
